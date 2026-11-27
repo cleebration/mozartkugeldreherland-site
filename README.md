@@ -15,6 +15,7 @@ ein kleines Node-Skript setzt die Seiten aus Bausteinen zusammen, das Amtsblatt 
 | `/inskription?lv=<nr>` | Landesakademie: Antrag → Bearbeitung → Bescheid → Prüfung (3 Fragen/Fakultät) → Urkunde (Druck/PDF, Social-Bild 1080×1350, QR) | `public/assets/akademie-app.js`, `src/data/pruefung.json` |
 | `/urkunde#<code>` | Echtheitsprüfung – die Urkunde steckt im Link (nach #, nie am Server); veränderte Links → „Fälschung erkannt“ | `public/assets/urkunde-code.js` |
 | `/studienbuch` | gesammelte Urkunden (localStorage), Grade: 5 LV = DKD, alle Fakultäten = Mag. rer. glob., alle 55 = Dr. h. c. glob.; Titelurkunde ab DKD | dto. |
+| `/kugeldreher` | Klickspiel: Tagesauftrag (für alle gleich, Wiener Datum), Serie/Statistik und Spielstand in localStorage, Ergebnis teilen, DE/EN (`?lang=en` oder Cookie `cleeb_lang`) | `public/assets/spiele/kugeldreher.js`, `kugeldreher-tag.js` |
 | `/devotionalien` | Shop – Produkte „in Vorbereitung“, Links in den Spreadshop folgen | hier |
 | `/impressum` · `/datenschutz` | Medieninhaber Chris H. Leeb (cleebration) | hier |
 
