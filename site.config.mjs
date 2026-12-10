@@ -19,7 +19,7 @@ export default {
      tragen dort `sites: [mozartkugeldreherland]`. Solange es keinen Eintrag gibt,
      liefert der Hub 404 – das Modul zeigt dann „Derzeit keine Beiträge“. */
   feeds: {
-    blog: "https://cleebration-blog-hub.vercel.app/feed/sites/mozartkugeldreherland.{lang}.json"
+    blog: "https://cleebration-blog-hub.polished-fire-0af4.workers.dev/feed/sites/mozartkugeldreherland.{lang}.json"
   },
 
   images: {
